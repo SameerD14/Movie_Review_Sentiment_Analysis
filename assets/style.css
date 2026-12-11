@@ -1,0 +1,120 @@
+
+/* Main background */
+.stApp {
+    background: linear-gradient(
+        135deg,
+        #0b1220 0%,
+        #101c32 100%
+    );
+    color: #f8fafc;
+}
+
+/* Main container */
+.block-container {
+    max-width: 1200px;
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* Main title */
+.main-title {
+    font-size: 44px;
+    font-weight: 800;
+    text-align: center;
+    color: #ffffff;
+    margin-bottom: 8px;
+}
+
+/* Subtitle */
+.subtitle {
+    text-align: center;
+    font-size: 17px;
+    color: #aab8cf;
+    margin-bottom: 30px;
+}
+
+/* Section heading */
+.section-heading {
+    font-size: 22px;
+    font-weight: 700;
+    color: #f8fafc;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+/* Metric cards */
+[data-testid="stMetric"] {
+    background: #1d2c45;
+    padding: 20px;
+    border-radius: 14px;
+    border: 1px solid #334155;
+}
+
+/* Text area */
+.stTextArea textarea {
+    background: #1d293d;
+    color: white;
+    border: 1px solid #475569;
+    border-radius: 12px;
+    font-size: 16px;
+}
+
+/* Primary buttons */
+div.stButton > button[kind="primary"] {
+    background: linear-gradient(
+        90deg,
+        #6954e8,
+        #8b5cf6
+    );
+    color: white;
+    border: none;
+    border-radius: 10px;
+    min-height: 48px;
+    font-weight: 700;
+}
+
+div.stButton > button[kind="primary"]:hover {
+    background: #957cf5;
+    color: white;
+}
+
+/* Result card */
+.result-card {
+    background: #21324e;
+    border: 1px solid #405172;
+    padding: 30px;
+    border-radius: 16px;
+    text-align: center;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.result-title {
+    color: white;
+    font-size: 28px;
+    font-weight: 800;
+}
+
+.confidence-text {
+    color: #cbd5e1;
+    font-size: 20px;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    color: #94a3b8;
+    font-size: 14px;
+    padding-top: 20px;
+}
+
+/* Dataframe */
+[data-testid="stDataFrame"] {
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+/* Divider */
+hr {
+    border-color: #334155;
+}
